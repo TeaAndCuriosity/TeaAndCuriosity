@@ -1,35 +1,41 @@
+<h1 align="center">Tea and Curiosity ☕</h1>
+<p align="center">Learn. Build. Refine. Share.</p>
+<p align="center">☕ <b>Now brewing:</b> my first YouTube video</p>
+
+## About me
+
+I'm **Nishant**, a self-taught open-source developer from India. I learn by building, fix my mistakes and share what I discover.
+
+```js
+const me = {
+  role: "Self-taught open-source developer",
+  interests: ["AI agents", "Chromium", "Automation", "Cybersecurity"],
+  languages: ["Hindi", "English"],
+  lesson: () => "Start small. Stay curious. Keep improving."
+};
+```
+
+## Language
 <p align="center">
-  <a href="https://youtube.com/@TeaAndCuriosity"><img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube" alt="YouTube"></a>
-  <a href="https://instagram.com/withteaandcuriosity"><img src="https://img.shields.io/badge/Instagram-Follow-purple?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <code>JavaScript</code> <code>Python</code> <code>Rust</code> <code>Go</code> <code>HTML</code> <code>CSS</code> <code>React</code> <code>Node.js</code> <code>Electron</code> <code>Tauri 2</code> <code>.NET</code>
 </p>
 
-## Note boxes
+## How I work
+- Learn from official documentation and trusted sources
+- Respect licences and give credit
+- Publish through official channels
+
 > [!TIP]
-> Learn a little every day.
+> You don't need to know everything to start. Start, then learn.
 
-> [!IMPORTANT]
-> Check facts before sharing them.
-
-## Checklist
-- [x] Choose a name
-- [ ] Upload first video
-
-## Table
-| What I share | Format |
-|:--|:-:|
-| Coding | 🔴 Live |
-| AI | 🎥 Video |
-| Facts | ⚡ Shorts |
-
-## Click to open
 <details>
-<summary>☕ What's brewing?</summary>
+<summary>🐞 A fun computer fact</summary>
 
-My first videos are coming soon.
+In 1947, engineers found a real moth inside a computer and taped it into their logbook.
 
 </details>
 
-## Small extras
-Press <kbd>Ctrl</kbd> + <kbd>S</kbd>. Water is H<sub>2</sub>O. Maths: $E = mc^2$. Footnote[^1].
-
-[^1]: A small note at the bottom.
+<p align="center">
+  <a href="https://youtube.com/@TeaAndCuriosity">YouTube</a> •
+  <a href="https://instagram.com/withteaandcuriosity">Instagram</a>
+</p>
