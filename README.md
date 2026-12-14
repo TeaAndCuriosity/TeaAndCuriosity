@@ -10,7 +10,10 @@ I'm **Nishant**, a self-taught open-source developer from India. I learn by buil
 const me = {
   role: "Self-taught open-source developer",
   interests: ["AI agents", "Chromium", "Automation", "Cybersecurity"],
-  languages: ["Hindi", "English"],
+  programming: ["JavaScript", "Python", "Rust", "Go"],
+  web: ["HTML", "CSS", "React", "Node.js"],
+  apps: ["Electron", "Tauri 2", ".NET"],
+  speaks: ["Hindi", "English"],
   lesson: () => "Start small. Stay curious. Keep improving."
 };
 ```
